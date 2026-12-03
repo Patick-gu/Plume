@@ -1,0 +1,6 @@
+{
+  "name": "Simulador de Dispersão de Poluentes",
+  "description": "Simulador interativo 2D de advecção-difusão com cálculo vetorial em tempo real, barreiras de contenção, Teorema de Green ao vivo e otimização de posicionamento para estudantes de engenharia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
